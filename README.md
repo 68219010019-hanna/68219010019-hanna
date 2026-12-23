@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td>
-      <h1>อลิชา ใจหวัง </h1>
+      <h1>อลิชา ใจหวัง (Alicha Jaiwang)</h1>
       <p><b>นักศึกษาแผนกวิชาเทคโนโลยีสารสนเทศ | Information Technology Student</b></p>
       <p>
         📍 Krabi, Thailand &nbsp;|&nbsp;
