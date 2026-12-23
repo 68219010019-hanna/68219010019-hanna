@@ -10,7 +10,7 @@
       <p>
         📍 Krabi, Thailand &nbsp;|&nbsp;
         ✉️ <a href="mailto:68219010019@kbtc.ac.th">68219010019@kbtc.ac.th</a> &nbsp;|&nbsp;
-        📞 +66 XX-XXX-XXXX
+        📞 +66 062-390-6184
       </p>
       <p>
         <a href="https://github.com/68219010019-hanna">
@@ -62,9 +62,8 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <b>🌐 Web Application Development</b><br/><br/>
-      <img src="project1.jpg" width="300" alt="Project Image 1"/><br/><br/>
-      <sub>พัฒนาเว็บไซต์และระบบจัดการข้อมูลด้วย HTML/CSS/JavaScript</sub><br/>
-      <a href="https://github.com/68219010019-hanna">ดูโค้ด/ผลงาน</a>
+      <img src="a3.jpg" width="300" alt="Project Image 1"/><br/><br/>
+      <sub>สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร</sub><br/>
     </td>
   </tr>
 </table>
