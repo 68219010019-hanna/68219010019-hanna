@@ -62,7 +62,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <b>🌐 Web Application Development</b><br/><br/>
-      <img src="a3.jpg" width="300" alt="Project Image 1"/><br/><br/>
+      <img src="a3.jpeg" width="300" alt="Project Image 1"/><br/><br/>
       <sub>สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร</sub><br/>
     </td>
   </tr>
