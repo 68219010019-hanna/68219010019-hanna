@@ -1,48 +1,76 @@
-<div align="center">
-
-  # 👨‍💼 [อลิชา  ใจหวัง]
-
-  [📍จังหวัดกระบี่ ประเทศไทย] • [📞 +66 XX XXX XXXX] • [✉️ 68219010019@kbtc.ac.th](mailto:68219010019@kbtc.ac.th)
-
- 
-
----
-
-## 📌 สรุปประวัติส่วนตัว (Professional Summary)
-
-<blockquote>
-ศึกศาอยู่ที่วิทยาลัยเทคนิคกระบี่
-</blockquote>
-
----
-
-## 🛠 ทักษะและความชำนาญ (Skills & Expertise)
-
+<!-- ส่วนหัว: รูปโปรไฟล์ + ชื่อ + ข้อมูลติดต่อ -->
 <table>
   <tr>
-    <td width="30%"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+    <td width="180" align="center">
+      <img src="a2.png" width="150" alt="Profile Photo" style="border-radius: 10px;"/>
     </td>
-  </tr>
-  <tr>
-    <td><b>Frameworks & Libs</b></td>
-    <td><b>Languages (ภาษา)</b></td>
     <td>
-      <b>Thai:</b> Native &nbsp;|&nbsp; <b>English:</b> Professional Working Proficiency
+      <h1>อลิชา ใจหวัง </h1>
+      <p><b>นักศึกษาแผนกวิชาเทคโนโลยีสารสนเทศ | Information Technology Student</b></p>
+      <p>
+        📍 Krabi, Thailand &nbsp;|&nbsp;
+        ✉️ <a href="mailto:68219010019@kbtc.ac.th">68219010019@kbtc.ac.th</a> &nbsp;|&nbsp;
+        📞 +66 XX-XXX-XXXX
+      </p>
+      <p>
+        <a href="https://github.com/68219010019-hanna">
+          <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+        </a>
+        <a href="https://linkedin.com/in/your-profile">
+          <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+        </a>
+        <a href="https://your-website.com">
+          <img src="https://img.shields.io/badge/WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+        </a>
+      </p>
     </td>
   </tr>
 </table>
 
+---
 
+## 👤 ข้อมูลส่วนตัว (Personal Info)
 
+* **สัญชาติ:** ไทย
+* **ศาสนา:** *อิสลาม*
+* **เกี่ยวกับฉัน:** กำลังศึกษาอยู่แผนกเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคกระบี่ มีความสนใจในการเขียนโปรแกรมและการจัดการฐานข้อมูลมุ่งมั่นที่จะเรียนรู้เทคโนโลยีใหม่ๆเพื่อนำไปต่อยอดในการทำงานจริง
 
+---
 
-<div align="center">
+## 🎓 ประวัติการศึกษา (Education)
 
-  <sub>✨ Document Updated: 2026 • Designed for Professional Resume/CV</sub>
+* **วิทยาลัยเทคนิคกระบี่ (Krabi Technical College)**
+  * **ระดับชั้น:**ปวช. 
+  * **สาขาวิชา:** เทคโนโลยีสารสนเทศ (Information Technology)
 
-</div>
+---
+
+## 💻 ความเชี่ยวชาญและทักษะ (Technical Skills)
+
+| หมวดหมู่ (Category) | ทักษะและความสามารถ (Skills & Tools) |
+| :--- | :--- |
+| **Languages** | Python, SQL, HTML/CSS, JavaScript, TypeScript |
+| **Databases** | PostgreSQL, MySQL |
+| **Cloud & DevOps** | Git, GitHub |
+| **Tools** | VS Code |
+
+---
+
+## 🚀 โครงการและผลงาน / เกียรติบัตร (Projects & Certificates)
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <b>🌐 Web Application Development</b><br/><br/>
+      <img src="project1.jpg" width="300" alt="Project Image 1"/><br/><br/>
+      <sub>พัฒนาเว็บไซต์และระบบจัดการข้อมูลด้วย HTML/CSS/JavaScript</sub><br/>
+      <a href="https://github.com/68219010019-hanna">ดูโค้ด/ผลงาน</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🤝 ทักษะด้านอื่นๆ (Soft Skills)
+
+การทำงานเป็นทีม (Teamwork) • การแก้ปัญหา (Problem-Solving) • การบริหารเวลา (Time Management) • การเรียนรู้อย่างต่อเนื่อง (Self-Learning)
