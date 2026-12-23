@@ -1,9 +1,6 @@
 <!-- ส่วนหัว: รูปโปรไฟล์ + ชื่อ + ข้อมูลติดต่อ -->
 <table>
   <tr>
-    <td width="180" align="center">
-      <img src="a2.png" width="150" alt="Profile Photo" style="border-radius: 10px;"/>
-    </td>
     <td>
       <h1>อลิชา ใจหวัง </h1>
       <p><b>นักศึกษาแผนกวิชาเทคโนโลยีสารสนเทศ | Information Technology Student</b></p>
